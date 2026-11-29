@@ -25,13 +25,15 @@ and two of the three designs cannot be powered from this panel.
 Penetration sits at a median of **24.81%** of households. Adoption among households that did not
 buy a category in the look-back runs at a median **18.24%**. The largest prioritised opportunities:
 
-| Category | Households not yet adopting | Adoption rate | Spend per adopter | Repeat (year-to-date, unadjusted) |
+| Category | Households not yet adopting | Adoption rate | Spend per adopter | 90-day repeat (adopters with full window) |
 |---|---|---|---|---|
-| Infant formula | 1,942 | 8.0% | $73.10 | 47.9% |
-| Diapers and disposables | 1,781 | 11.6% | $34.50 | 51.5% |
-| Prepaid wireless | 2,049 | 5.1% | $43.70 | 31.2% |
-| Baby foods | 1,849 | 9.4% | $19.30 | 55.7% |
-| Imported wine | 1,971 | 7.9% | $25.60 | 37.3% |
+| Infant formula | 1,942 | 8.0% | $73.11 | 49.6% (n=119) |
+| Diapers and disposables | 1,781 | 11.6% | $34.48 | 43.4% (n=175) |
+| Prepaid wireless | 2,049 | 5.1% | $43.67 | 25.7% (n=74) |
+| Baby foods | 1,849 | 9.4% | $19.25 | 52.3% (n=132) |
+| Imported wine | 1,971 | 7.9% | $25.64 | 35.9% (n=117) |
+
+The repeat column rests on 74 to 132 adopters per category, so each figure carries wide uncertainty and should be read as a ranking input, not a precise rate.
 
 **Implication.** Infant formula is the single clearest case: high spend per adopter and a large
 untried base, in a category where repeat is naturally high because the purchase is recurring. Its

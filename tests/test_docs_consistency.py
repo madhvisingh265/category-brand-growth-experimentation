@@ -42,3 +42,22 @@ def test_median_brand_repeat_in_recommendations(results):
 def test_no_pound_signs_in_docs():
     assert "£" not in _text("README.md", "reports/MEASURED_VS_SIMULATED.md",
                             "reports/BUSINESS_RECOMMENDATIONS.md", "docs/DATA_DICTIONARY.md")
+
+
+def test_opportunity_table_matches_category_opportunity_csv():
+    import pandas as pd
+    from src import config
+    path = config.DATA_PROCESSED / "category_opportunity.csv"
+    if not path.exists():
+        pytest.skip("pipeline outputs missing")
+    top = pd.read_csv(path).head(5)
+    doc = _text("reports/BUSINESS_RECOMMENDATIONS.md")
+    for _, r in top.iterrows():
+        assert f"{r.repeat_rate_pct:.1f}%" in doc, r.product_category
+        assert f"{int(r.headroom_households):,}" in doc, r.product_category
+
+
+def test_experiment_numbers_in_docs_match_designs(results):
+    doc = _text("reports/BUSINESS_RECOMMENDATIONS.md")
+    for d in results["experiment_feasibility"]:
+        assert f"{d['eligible_pool']:,}" in doc
