@@ -1,0 +1,127 @@
+{
+  "fetched_utc": "2026-11-29T17:20:49+00:00",
+  "dataset": "The Complete Journey",
+  "citation": "84.51 (2017). The Complete Journey. Accessed via the `completejourney` data package (Boehmke, B. & Mortimer, S.), CC0 1.0 Universal.",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "source_url": "https://github.com/bradleyboehmke/completejourney",
+  "tables": {
+    "transactions": {
+      "rows": 1469307,
+      "expected_rows": 1469307,
+      "rows_match_published": true,
+      "columns": [
+        "household_id",
+        "store_id",
+        "basket_id",
+        "product_id",
+        "quantity",
+        "sales_value",
+        "retail_disc",
+        "coupon_disc",
+        "coupon_match_disc",
+        "week",
+        "transaction_timestamp"
+      ],
+      "bytes": 13310181,
+      "sha256": "5069e9caa94fed483c6733d11132e4fd8aa6a1c50f8fbbcd97aa2c9092f2b823"
+    },
+    "products": {
+      "rows": 92331,
+      "expected_rows": 92331,
+      "rows_match_published": true,
+      "columns": [
+        "product_id",
+        "manufacturer_id",
+        "department",
+        "brand",
+        "product_category",
+        "product_type",
+        "package_size"
+      ],
+      "bytes": 1213789,
+      "sha256": "43e02c2b11e0df655c33015d99bc1b4a0646d254288f20c4d808f19709bda4c8"
+    },
+    "demographics": {
+      "rows": 801,
+      "expected_rows": 801,
+      "rows_match_published": true,
+      "columns": [
+        "household_id",
+        "age",
+        "income",
+        "home_ownership",
+        "marital_status",
+        "household_size",
+        "household_comp",
+        "kids_count"
+      ],
+      "bytes": 11438,
+      "sha256": "2a41f3a61b859130c4142690f5cd8cfcfd386fdc85b941247d271abc3d7b28a9"
+    },
+    "campaigns": {
+      "rows": 6589,
+      "expected_rows": 6589,
+      "rows_match_published": true,
+      "columns": [
+        "campaign_id",
+        "household_id"
+      ],
+      "bytes": 17378,
+      "sha256": "f47c668ac2173cd93b62dfbca25561ea76670911bcd94339b2f0921ec0d8f7c7"
+    },
+    "campaign_descriptions": {
+      "rows": 27,
+      "expected_rows": 27,
+      "rows_match_published": true,
+      "columns": [
+        "campaign_id",
+        "campaign_type",
+        "start_date",
+        "end_date"
+      ],
+      "bytes": 3605,
+      "sha256": "d9310a8bacdfe126f9df3f6b8e21e4bd06fa422f2ee434aa26c86c4278c418a7"
+    },
+    "coupons": {
+      "rows": 116204,
+      "expected_rows": 116204,
+      "rows_match_published": true,
+      "columns": [
+        "coupon_upc",
+        "product_id",
+        "campaign_id"
+      ],
+      "bytes": 435983,
+      "sha256": "a2f2f14790f6a2dd1f8cfe8358c0ff5319fd744e98c282b2034d1b01dfd4f375"
+    },
+    "coupon_redemptions": {
+      "rows": 2102,
+      "expected_rows": 2102,
+      "rows_match_published": true,
+      "columns": [
+        "household_id",
+        "coupon_upc",
+        "campaign_id",
+        "redemption_date"
+      ],
+      "bytes": 15851,
+      "sha256": "c4205324b86c7412fcff65b315add2fe0179d2ac87fdbbc2b7ab7c2d92671979"
+    },
+    "promotions": {
+      "rows": 20940529,
+      "expected_rows": 20940529,
+      "rows_match_published": true,
+      "columns": [
+        "product_id",
+        "store_id",
+        "display_location",
+        "mailer_location",
+        "week"
+      ],
+      "bytes": 27853918,
+      "sha256": "7c9fc0bce6b85e7a73470c71a648f9077fe05d989c697c6a911d8658b425dfa2"
+    }
+  },
+  "households_in_transactions": 2469,
+  "households_match_published": true
+}
