@@ -63,7 +63,7 @@ repeat at full price, not on trial volume.
 
 ## 3. Where switching happens, and where it does not
 
-Of 240 profiled categories, **20** are switching categories (multi-brand buyers with low loyalty
+Of 207 profiled categories, **20** are switching categories (multi-brand buyers with low loyalty
 share), **95** are habit categories where the typical household's spend concentrates on one brand
 (median loyalty share 0.86), and 92 are mixed.
 

@@ -61,3 +61,11 @@ def test_experiment_numbers_in_docs_match_designs(results):
     doc = _text("reports/BUSINESS_RECOMMENDATIONS.md")
     for d in results["experiment_feasibility"]:
         assert f"{d['eligible_pool']:,}" in doc
+
+
+def test_profiled_category_count_in_docs(results):
+    n = results["repertoire"]["categories_profiled"]
+    doc = _text("README.md", "reports/BUSINESS_RECOMMENDATIONS.md")
+    assert f"of {n} profiled categories" in doc
+    assert (results["repertoire"]["switching_categories"]
+            + results["repertoire"]["habit_categories"] <= n)

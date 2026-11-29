@@ -20,7 +20,7 @@ generates data is a clearly labelled synthetic funnel, quarantined on its own pa
 |---|---|
 | Where is category headroom? | Median category penetration is **24.81%**; only 7 of 300 categories reach 80%. Largest prioritised headroom: infant formula, diapers, prepaid wireless. |
 | Do brand trials stick? | Median brand adoption **9.59%**. Brand repeat by 90 days is **23.72%**, against **36.15%** for categories (Kaplan-Meier, censoring-adjusted). |
-| Where does switching happen? | **20** of 240 profiled categories are switching categories. **95** are habit categories where loyalty share averages 0.86. |
+| Where does switching happen? | **20** of 207 profiled categories are switching categories. **95** are habit categories where loyalty share averages 0.86. |
 | Which pairs are complementary? | Pasta sauce ↔ noodles (lift 9.87), deli meat ↔ cheese (9.33). Hot dog → buns is strongly one-directional: 70% vs 13%. |
 | Is the campaign effect real? | **Cannot be claimed.** Targeted households were already different before any campaign ran (0 of 4 pre-period metrics balanced). |
 | Which experiments can this panel power? | **One of three.** Cross-sell (Design C) is feasible. Category discovery and brand incentive need far larger samples than this panel holds. |
@@ -40,7 +40,9 @@ be called a "first purchase", when most are routine repeats that happen to be th
 `National` or `Private`, a tier flag rather than a brand. Brands are proxied by
 `manufacturer_id` within category. But 60 categories are over 70% one manufacturer, where
 "adopting the brand" is the same event as adopting the category. A brand adoption rate of 100%
-there is an artefact. The concentration gate excludes them, and the exclusion is reported.
+there is an artefact. The concentration gate flags all 60. Of those, 33 are excluded on that
+ground alone and the other 27 also fail a sample-size gate. In total 207 of 300 categories pass
+every gate, and the exclusions are reported.
 
 **3. Right-censoring is corrected, not ignored.** The file ends on 1 January 2018. A household
 that first buys in week 50 has two weeks to repeat. Repeat is reported both as a restricted rate
