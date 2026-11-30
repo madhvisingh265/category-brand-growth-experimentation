@@ -80,7 +80,7 @@ pip install -r requirements.txt
 python -m src.download_data      # fetches the tables via the completejourney package
 python -m src.clean              # quality audit, exclusions, analysis table
 python -m src.pipeline           # warehouse, all analytics, experiment designs
-python -m pytest -q              # 76 tests
+python -m pytest -q              # 89 tests
 streamlit run dashboard/app.py
 ```
 
@@ -101,7 +101,7 @@ src/                 download, clean, warehouse, pipeline
 src/analytics/       penetration, brands, repeat_behaviour, basket,
                      promotions, experiments, synthetic_funnel
 dashboard/           Streamlit app (app.py + views/)
-tests/               76 pytest tests, including independent recomputation
+tests/               89 pytest tests, including independent recomputation
 reports/             business recommendations, measured-vs-simulated ledger, figures
 docs/                data quality report, data dictionary
 ```
@@ -116,7 +116,7 @@ the code and its own test.
 ## Testing
 
 ```bash
-python -m pytest -q     # 76 passed
+python -m pytest -q     # 89 passed
 ```
 
 - **Cleaning:** fuel removed, discount signs, derived-flag consistency.
